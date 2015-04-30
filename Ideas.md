@@ -1,0 +1,1 @@
+- Certain powerful enemy attacks can hit Frauki during the roll/flip
