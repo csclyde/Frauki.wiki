@@ -1,1 +1,2 @@
 - Certain powerful enemy attacks can hit Frauki during the roll/flip
+- Tar projectile explodes when you hit it, squashes when it bounces
