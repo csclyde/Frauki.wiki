@@ -1,4 +1,4 @@
-# Triggers
+## Description
 
 Triggers exist on their own object layer in the map, one per slice. They are represented by rectangle objects in Tiled. They have a default set of properties listed below. When the game starts, a trigger manager will parse these layers and create the triggers. Then, every frame the trigger manager will determine which triggers are near the camera, and activate that trigger. Active triggers have their execution condition checked first. It can either fire only when the player first enters it, fire while they stay within in, or once they leave it. Then, it checks that the condition is true. If it is, it performs the specified action. The "Once" property will determine whether the trigger can only fire once, or if it can fire any number of times. if it fires once, its activation will also disable it.
 
@@ -14,18 +14,15 @@ Actions are arrays of events + parameters. When they are activated, the list wil
     ]
 
 ## Trigger properties
----------------
-Execute: enter, stay, exit
-Once: true, false
-Condition: condition_name
-Action: action_name
+- Execute: enter, stay, exit
+- Once: true, false
+- Condition: condition_name
+- Action: action_name
 
 ## Trigger events
----------------
 - set_flag: name, value
 - wait: duration
 
 
 ## Remaining Questions
----------------
 How will other objects/tiles be specified? There should be a generic mechanism for a trigger to reference other objects, so that it may act on them. This could be individual names of objects, or it could be other "regions", where the trigger will reference all objects within the region. The region itself is just a rectangle. Every trigger itself could be a region.
