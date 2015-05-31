@@ -13,6 +13,11 @@ Actions are arrays of events + parameters. When they are activated, the list wil
         { event_name: 'return_control' }
     ]
 
+## Code
+In the code, there should be a trigger class. One of these will be instantiated for each trigger defined in the map. The trigger class has an internal timer that is set by the "wait" command. So the wait command will only pause that individual trigger. The class also accepts the list of actions, and will sequentially call the events.
+
+There is also a trigger manager. This will hold a list of all the triggers and determine which are activate (within the camera radius). Then, it will check if the execute conditions on each have been triggered. 
+
 ## Trigger properties
 - Execute: enter, stay, exit
 - Once: true, false
@@ -22,7 +27,6 @@ Actions are arrays of events + parameters. When they are activated, the list wil
 ## Trigger events
 - set_flag: name, value
 - wait: duration
-
 
 ## Remaining Questions
 How will other objects/tiles be specified? There should be a generic mechanism for a trigger to reference other objects, so that it may act on them. This could be individual names of objects, or it could be other "regions", where the trigger will reference all objects within the region. The region itself is just a rectangle. Every trigger itself could be a region.
