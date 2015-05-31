@@ -27,6 +27,7 @@ There is also a trigger manager. This will hold a list of all the triggers and d
 ## Trigger events
 - set_flag: name, value
 - wait: duration
+- spawn_enemy: type, position
 
 ## Remaining Questions
 How will other objects/tiles be specified? There should be a generic mechanism for a trigger to reference other objects, so that it may act on them. This could be individual names of objects, or it could be other "regions", where the trigger will reference all objects within the region. The region itself is just a rectangle. Every trigger itself could be a region.
